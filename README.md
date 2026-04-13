@@ -1,16 +1,22 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**NagashreePaii/NagashreePaii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=500&size=50&duration=4000&pause=800&color=C77DFF&center=true&vCenter=true&multiline=true&repeat=false&width=900&height=140&lines=Initializing+entity...;Name:+Nagashree;Status:+Fallen+Angel;Function:+Developer" width="70%" />
+
+<br><br>
+
+<pre>
+<!-- entity.origin    :: celestial
+entity.state   :: fallen
+entity.function   :: developer -->
+
+BTech @ NMAMIT
+GenAI • Java
+ML • Programming
+
+music • dance • code
+</pre>
+
+
